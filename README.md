@@ -6,6 +6,6 @@ and feature ideas.
 
 **File an issue:** run `vibehabit feedback` (it opens a pre-filled issue in your
 browser — vibehabit sends nothing, you review and submit), or
-[open one directly](https://github.com/joeaspence/vibehabit-feedback/issues/new).
+[open one directly](https://github.com/vibehabithq/feedback/issues/new).
 
 Install: `npm install -g vibehabit` · https://vibehabit.io
